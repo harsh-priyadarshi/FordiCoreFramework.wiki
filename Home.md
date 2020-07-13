@@ -5,6 +5,7 @@
 
 ### Setup
 1. Install TextMesh Pro.
+2. Install [ Unity-UI-Rounded-Corners](https://github.com/kirevdokimov/Unity-UI-Rounded-Corners/releases/tag/v2.0.1).
 2. Import FordiCoreFramework_v1.1.0
 3. To use an existing scene as an experience scene drop  Fordi > Prefabs > StateMachine.prefab in it.
 
