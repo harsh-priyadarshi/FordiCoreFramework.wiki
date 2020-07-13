@@ -28,13 +28,11 @@ Each experience has its dependencies. Select each experience to assign the resou
 1. Asset database file is available at Fordi > UIFramework > Settings > AssetDatabase.asset.
 2. You can also create new database file by right clicking in projcet section. You must assign the new file in CommonResource.cs script attached to StateMachine.prefab.
 
-![](https://github.com/harsh-priyadarshi/Mandala/blob/master/Images/ResourcesPopulation.png)
-
 ### User Interface Customisation
 1. The user interface is fully customizable.
 The colors can be customized globally by tweaking the default theme settings.
 
-![](https://github.com/harsh-priyadarshi/Mandala/blob/master/Images/Theme.png)
+![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/4.TweakingUI.JPG)
 
 This can also be used to create multiple themes for the app.
 2. Apart from this, blueprints of all screens and their list item are available as prefabs and these can be customized.
