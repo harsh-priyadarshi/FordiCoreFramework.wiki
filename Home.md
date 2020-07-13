@@ -57,16 +57,16 @@ The user interface is fully customizable. The colors can be customized globally 
 * **`UIEngine.cs`:** This class is responsible for managing the user interface. It can be accessed as:
 `IUIEngine` m_uiEngine = IOC.Resolve<IUIEngine>();`
 It can be used to open and close menus and check if menu is open:
-1. `void OpenMenu(MenuItemInfo[] menuItemInfos);`
+1. `void OpenMenu(MenuArgs args);`
 2. `void CloseMenu();`
-3. `void OpenGridMenu(MenuItemInfo[] menuItemInfos, string title);`
+3. `void OpenGridMenu(MenuArgs args);`
 4. `bool IsMenuOpen { get; }`
 
 * **Create New Experience:**
-1. Create a class `NewExperience.cs` extending `Gameplay.cs`.
+1. Create a class `NewExperience.cs` extending `Experience.cs`.
 2. Extend the `ExperienceType` enum to include a type for this new experience. Make sure you don't change the order of types.
 3. Create an empty gameobject inside Experiences of ExperieinceMachine prefab and attach the `NewExperience.cs` on it.
-4. Create a new variable inside `StateMachine.cs` for this new experience. Initialise it in `Awake` and update `GetExperience` methods.
+4. Create a new variable inside `StateMachine.cs` for this new experience. Initialize it in `Awake` and update `GetExperience` methods.
 
 ```C#
         public IExperience GetExperience(ExperienceType experience)
