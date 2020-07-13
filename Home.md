@@ -21,22 +21,20 @@
 ![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/2.EditingMenu.JPG)
 
 ### Local Database
-Each experience has its dependencies. Select each experience to assign the resources required.
 
 ![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/3.PopulatingAsset.JPG)
 
 1. Asset database file is available at Fordi > UIFramework > Settings > AssetDatabase.asset.
-2. You can also create new database file by right clicking in projcet section. You must assign the new file in CommonResource.cs script attached to StateMachine.prefab.
+2. You can also create new database file by right-clicking in Project section. You must assign the new file in CommonResource.cs script attached to StateMachine.prefab.
 
 ### User Interface Customisation
-1. The user interface is fully customizable.
-The colors can be customized globally by tweaking the default theme settings.
-
 ![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/4.TweakingUI.JPG)
 
-This can also be used to create multiple themes for the app.
+The user interface is fully customizable. The colors can be customized globally by tweaking the default theme settings.
+1. This can also be used to create multiple themes for the app.
 2. Apart from this, blueprints of all screens and their list item are available as prefabs and these can be customized.
 3. To override the global theme, create a theme, and assign as skin to individual UI elements.
+
 
 ### Scripting API
 * **`IOC.cs`:** This is the container class having all core references.
