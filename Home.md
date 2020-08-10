@@ -43,7 +43,7 @@ The user interface is fully customizable. The colors can be customized globally 
 
 * **`ExperienceDeps.cs`:** This class is mainly used to register dependencies.
 
-* **`MenuSelection.cs`:** This is used to store all resources selected by user while starting a meditation. It can be accessed as:
+* **`MenuSelection.cs`:** This is used to store all resources selected by user while starting a level. It can be accessed as:
 `IMenuSelection m_menuSelection = IOC.Resolve<MenuSelection>();`
 
 * **`StateMachine.cs`:** This is the main class managing core functionality and different experiences. It should be accessed as:
