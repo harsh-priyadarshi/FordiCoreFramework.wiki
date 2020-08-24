@@ -15,21 +15,14 @@
 3. Select the menu asset.
 3. Click on the plus button to add a new menu item. Menus can be reordered.
 
-![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/1.LocatingMenu.JPG)
-
 4. Expand the item list and assign menu name, text, command (optional), path (optional) and sprite (optional) for each item.
 
-![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/2.EditingMenu.JPG)
-
 ### Local Database
-
-![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/3.PopulatingAsset.JPG)
 
 1. Asset database file is available at Fordi > UIFramework > Settings > AssetDatabase.asset.
 2. You can also create new database file by right-clicking in Project section. You must assign the new file in CommonResource.cs script attached to StateMachine.prefab.
 
 ### User Interface Customisation
-![](https://github.com/harsh-priyadarshi/FordiCoreFramework/blob/master/Illustrations/4.TweakingUI.JPG)
 
 The user interface is fully customizable. The colors can be customized globally by tweaking the default theme settings.
 1. This can also be used to create multiple themes for the app.
